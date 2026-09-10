@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Tecnologia para Todos: informação e recursos sobre acessibilidade digital."
+    >
+
+    <title>Tecnologia para Todos | Acessibilidade Digital</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+</head>
+
+<body>
+
+    <a href="#conteudo" class="skip-link">
+        Pular para o conteúdo principal
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <div class="container cabecalho-container">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icone">✦</span>
+                Tecnologia para Todos
+            </a>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+
+                <ul>
+                    <li>
+                        <a href="#inicio">Início</a>
+                    </li>
+
+                    <li>
+                        <a href="#acessibilidade">Acessibilidade</a>
+                    </li>
+
+                    <li>
+                        <a href="#recursos">Recursos</a>
+                    </li>
+
+                    <li>
+                        <a href="#sobre">Sobre</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <button
+                class="botao-acessibilidade"
+                id="abrir-acessibilidade"
+                type="button"
+                aria-label="Abrir opções de acessibilidade"
+            >
+                ⚙ Acessibilidade
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAINEL DE ACESSIBILIDADE -->
+
+    <aside
+        class="painel-acessibilidade"
+        id="painel-acessibilidade"
+        aria-label="Opções de acessibilidade"
+        aria-hidden="true"
+    >
+
+        <div class="painel-topo">
+
+            <h2>Acessibilidade</h2>
+
+            <button
+                id="fechar-acessibilidade"
+                type="button"
+                aria-label="Fechar painel de acessibilidade"
+            >
+                ×
+            </button>
+
+        </div>
+
+        <p class="painel-descricao">
+            Personalize a página de acordo com suas necessidades.
+        </p>
+
+        <div class="controles">
+
+            <button id="aumentar-fonte" type="button">
+                A+ Aumentar texto
+            </button>
+
+            <button id="diminuir-fonte" type="button">
+                A− Diminuir texto
+            </button>
+
+            <button id="contraste" type="button">
+                ◐ Alto contraste
+            </button>
+
+            <button id="leitura" type="button">
+                🔊 Modo de leitura
+            </button>
+
+            <button id="resetar" type="button">
+                ↺ Restaurar padrão
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <main id="conteudo">
+
+        <!-- HERO -->
+
+        <section
+            id="inicio"
+            class="hero"
+            aria-labelledby="titulo-principal"
+        >
+
+            <div class="hero-brilho brilho-1"></div>
+            <div class="hero-brilho brilho-2"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-conteudo">
+
+                    <span class="etiqueta">
+                        ACESSIBILIDADE DIGITAL
+                    </span>
+
+                    <h1 id="titulo-principal">
+                        Tecnologia para todos,
+                        <span>sem deixar ninguém para trás.</span>
+                    </h1>
+
+                    <p class="hero-texto">
+                        A tecnologia deve ser acessível para todas as pessoas.
+                        Conheça práticas, recursos e informações que ajudam a
+                        tornar o mundo digital mais inclusivo.
+                    </p>
+
+                    <div class="hero-botoes">
+
+                        <a href="#acessibilidade" class="botao-principal">
+                            Conheça a acessibilidade
+                            <span>→</span>
+                        </a>
+
+                        <a href="#recursos" class="botao-secundario">
+                            Ver recursos
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+
+                    <div class="circulo-externo"></div>
+
+                    <div class="visual-card">
+
+                        <div class="visual-topo">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="visual-conteudo">
+
+                            <div class="visual-icone">
+                                ♿
+                            </div>
+
+                            <div class="visual-linha grande"></div>
+                            <div class="visual-linha"></div>
+
+                            <div class="visual-botoes">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="icone-flutuante icone-1">
+                        👁
+                    </div>
+
+                    <div class="icone-flutuante icone-2">
+                        ⌨
+                    </div>
+
+                    <div class="icone-flutuante icone-3">
+                        🔊
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACESSIBILIDADE -->
+
+        <section
+            id="acessibilidade"
+            class="secao"
+            aria-labelledby="titulo-acessibilidade"
+        >
+
+            <div class="container">
+
+                <div class="secao-cabecalho">
+
+                    <span class="etiqueta">
+                        INCLUSÃO DIGITAL
+                    </span>
+
+                    <h2 id="titulo-acessibilidade">
+                        O que é acessibilidade digital?
+                    </h2>
+
+                    <p>
+                        A acessibilidade digital busca garantir que sites,
+                        aplicativos e tecnologias possam ser utilizados por
+                        pessoas com diferentes necessidades e limitações.
+                    </p>
+
+                </div>
+
+
+                <div class="cards">
+
+                    <article class="card">
+
+                        <div class="card-icone">
+                            ♿
+                        </div>
+
+                        <span class="numero-card">01</span>
+
+                        <h3>
+                            Acessibilidade
+                        </h3>
+
+                        <p>
+                            Recursos que permitem que pessoas com deficiência
+                            tenham acesso aos conteúdos e serviços digitais.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-icone">
+                            👁️
+                        </div>
+
+                        <span class="numero-card">02</span>
+
+                        <h3>
+                            Inclusão
+                        </h3>
+
+                        <p>
+                            Um ambiente digital inclusivo considera diferentes
+                            formas de enxergar, ouvir, compreender e interagir.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <div class="card-icone">
+                            ⌨️
+                        </div>
+
+                        <span class="numero-card">03</span>
+
+                        <h3>
+                            Facilidade de uso
+                        </h3>
+
+                        <p>
+                            Interfaces bem planejadas tornam a navegação mais
+                            simples, clara e acessível para todos.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECURSOS -->
+
+        <section
+            id="recursos"
+            class="secao recursos-secao"
+            aria-labelledby="titulo-recursos"
+        >
+
+            <div class="container">
+
+                <div class="secao-cabecalho centralizado">
+
+                    <span class="etiqueta">
+                        RECURSOS
+                    </span>
+
+                    <h2 id="titulo-recursos">
+                        Como tornar um site mais acessível?
+                    </h2>
+
+                    <p>
+                        Pequenas decisões durante o desenvolvimento podem
+                        transformar completamente a experiência de navegação.
+                    </p>
+
+                </div>
+
+
+                <div class="recursos-grid">
+
+                    <article class="recurso">
+
+                        <div class="recurso-icone">
+                            🎨
+                        </div>
+
+                        <h3>
+                            Contraste adequado
+                        </h3>
+
+                        <p>
+                            Utilize cores com contraste suficiente para facilitar
+                            a leitura do conteúdo.
+                        </p>
+
+                    </article>
+
+
+                    <article class="recurso">
+
+                        <div class="recurso-icone">
+                            🖼️
+                        </div>
+
+                        <h3>
+                            Textos alternativos
+                        </h3>
+
+                        <p>
+                            Imagens importantes devem possuir descrições
+                            alternativas para usuários de leitores de tela.
+                        </p>
+
+                    </article>
+
+
+                    <article class="recurso">
+
+                        <div class="recurso-icone">
+                            ⌨️
+                        </div>
+
+                        <h3>
+                            Navegação pelo teclado
+                        </h3>
+
+                        <p>
+                            Todas as funções importantes devem poder ser
+                            utilizadas sem depender exclusivamente do mouse.
+                        </p>
+
+                    </article>
+
+
+                    <article class="recurso">
+
+                        <div class="recurso-icone">
+                            🧩
+                        </div>
+
+                        <h3>
+                            Estrutura semântica
+                        </h3>
+
+                        <p>
+                            Elementos HTML semânticos ajudam tecnologias
+                            assistivas a compreenderem a estrutura da página.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+
+        <section
+            id="sobre"
+            class="secao sobre-secao"
+            aria-labelledby="titulo-sobre"
+        >
+
+            <div class="container sobre-container">
+
+                <div class="sobre-titulo">
+
+                    <span class="etiqueta">
+                        SOBRE O PROJETO
+                    </span>
+
+                    <h2 id="titulo-sobre">
+                        Tecnologia para Todos
+                    </h2>
+
+                </div>
+
+
+                <div class="sobre-texto">
+
+                    <p>
+                        Este projeto foi desenvolvido com o objetivo de
+                        apresentar a importância da acessibilidade digital
+                        e incentivar a criação de experiências tecnológicas
+                        mais inclusivas.
+                    </p>
+
+                    <p>
+                        A proposta é mostrar que acessibilidade não é apenas
+                        uma característica adicional de um site, mas uma
+                        parte importante do desenvolvimento de produtos
+                        digitais.
+                    </p>
+
+                    <div class="sobre-destaque">
+                        <strong>
+                            A tecnologia deve incluir,
+                            não excluir.
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <div class="container rodape-container">
+
+            <div>
+
+                <a href="#inicio" class="logo">
+                    <span class="logo-icone">✦</span>
+                    Tecnologia para Todos
+                </a>
+
+                <p>
+                    Acessibilidade digital para uma tecnologia mais inclusiva.
+                </p>
+
+            </div>
+
+            <p class="copyright">
+                © 2026 Tecnologia para Todos.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <div
+        id="mensagem-leitura"
+        class="mensagem-leitura"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+
+    <script
+        src="{{ url_for('static', filename='js/script.js') }}"
+    ></script>
+
+</body>
+</html>
