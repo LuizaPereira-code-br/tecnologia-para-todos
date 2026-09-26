@@ -1,0 +1,2 @@
+tecnologia-para-todos0.1
+É um projeto para acessibilidades para todos no mundo digital. Onde nele, além de ter alguma conversão para pessoas com deficiência física, auditiva, visual, intelectual e mental/psicossocial, também trabalharemos com ensino de segurança ditigal tipo: para pessoas de idade e até mesmo outros tipos de pessoas a não cair em golpes, ensinando alfebetização para aqueles que não tiveram oportunidade, e muito mais.
