@@ -45,3 +45,9 @@ app/
     fonts/              # OpenDyslexic
 tests/                  # testes automatizados (pytest)
 ```
+
+Feito por alunos da faculdade Uninassau.
+Alunos: M. Luiza Pereira,
+M. Eduarda Gomes,
+Ana Luísa Rodrigues,
+Rebeca Souza.
