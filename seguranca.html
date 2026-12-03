@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+
+{% block titulo %}Segurança Digital | Tecnologia para Todos{% endblock %}
+
+{% block conteudo %}
+
+    <section class="secao secao-topo" aria-labelledby="titulo-seguranca">
+        <div class="container">
+
+            <div class="secao-cabecalho">
+                <span class="etiqueta">FIQUE ATENTO</span>
+                <h2 id="titulo-seguranca">Não caia em golpes digitais</h2>
+                <p>
+                    Todos os dias, milhares de pessoas perdem dinheiro para golpes na
+                    internet — muitas vezes por não saber reconhecer os sinais de alerta.
+                    Aqui você aprende a se proteger, com exemplos reais.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- GOLPES COMUNS -->
+    <section class="secao recursos-secao" aria-labelledby="titulo-tipos">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">OS MAIS COMUNS</span>
+                <h2 id="titulo-tipos">Golpes que você precisa conhecer</h2>
+            </div>
+
+            <div class="cards">
+
+                <article class="card">
+                    <div class="card-icone"><span>📱</span></div>
+                    <span class="numero-card">01</span>
+                    <h3>WhatsApp clonado</h3>
+                    <p>
+                        Um contato conhecido (ou o número de um familiar) pede um "empréstimo"
+                        urgente ou um código de verificação. Nunca envie códigos recebidos por SMS
+                        para ninguém, mesmo que peçam com urgência.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icone"><span>💸</span></div>
+                    <span class="numero-card">02</span>
+                    <h3>Falso Pix / boleto</h3>
+                    <p>
+                        Mensagens ou ligações avisando de uma "dívida" ou "prêmio", pedindo Pix
+                        imediato. Bancos e órgãos oficiais nunca pedem pagamento por chamada
+                        urgente ou fora do aplicativo oficial.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icone"><span>🔗</span></div>
+                    <span class="numero-card">03</span>
+                    <h3>Links falsos (phishing)</h3>
+                    <p>
+                        E-mails ou SMS com links parecidos com os de bancos e lojas reais, pedindo
+                        para você "confirmar seus dados". Desconfie sempre de links recebidos por
+                        mensagem — digite o endereço direto no navegador.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icone"><span>🎧</span></div>
+                    <span class="numero-card">04</span>
+                    <h3>Falso suporte técnico</h3>
+                    <p>
+                        Ligações dizendo que seu computador ou conta "foi invadido" e pedindo
+                        acesso remoto ou senhas. Empresas de verdade não ligam pedindo sua senha.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icone"><span>💼</span></div>
+                    <span class="numero-card">05</span>
+                    <h3>Falsa proposta de emprego</h3>
+                    <p>
+                        Vagas "fáceis" que pedem pagamento antecipado por "material" ou
+                        "cadastro". Empresa séria nunca cobra do candidato para contratar.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-icone"><span>👨‍👩‍👧</span></div>
+                    <span class="numero-card">06</span>
+                    <h3>Golpe do parente</h3>
+                    <p>
+                        Ligação de alguém chorando ou com a voz "diferente" dizendo ser um filho
+                        ou neto em apuros, pedindo dinheiro na hora. Desligue e ligue de volta no
+                        número que você já conhece.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- QUIZ INTERATIVO -->
+    <section class="secao" aria-labelledby="titulo-quiz">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">TESTE-SE</span>
+                <h2 id="titulo-quiz">É golpe ou não é?</h2>
+                <p>Leia a situação e diga se você acha que é um golpe.</p>
+            </div>
+
+            <div class="quiz-caixa" id="quiz-golpes">
+
+                <p class="quiz-progresso" id="quiz-progresso" aria-live="polite"></p>
+
+                <p class="quiz-pergunta" id="quiz-pergunta"></p>
+
+                <div class="quiz-botoes">
+                    <button type="button" class="botao-principal" id="quiz-sim">É golpe</button>
+                    <button type="button" class="botao-secundario" id="quiz-nao">Não é golpe</button>
+                </div>
+
+                <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+                <button type="button" class="botao-secundario quiz-reiniciar" id="quiz-reiniciar" hidden>
+                    Reiniciar teste
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- O QUE FAZER -->
+    <section class="secao recursos-secao" aria-labelledby="titulo-protecao">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">SE ACONTECER COM VOCÊ</span>
+                <h2 id="titulo-protecao">Como se proteger</h2>
+            </div>
+
+            <div class="recursos-grid">
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>⏸️</span></div>
+                    <h3>Pare e respire</h3>
+                    <p>Golpistas criam urgência de propósito. Se algo pede pressa, desconfie primeiro.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>☎️</span></div>
+                    <h3>Confirme por outro canal</h3>
+                    <p>Ligue para a pessoa ou empresa usando um número que você já conhece, não o que te mandaram.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>🔒</span></div>
+                    <h3>Nunca compartilhe códigos</h3>
+                    <p>Códigos de SMS, senhas e dados do cartão nunca devem ser enviados a ninguém.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>🚨</span></div>
+                    <h3>Já caiu em um golpe?</h3>
+                    <p>Ligue para seu banco imediatamente e registre um Boletim de Ocorrência.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+{% endblock %}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Tecnologia para Todos: informação e recursos sobre acessibilidade digital."
+    >
+
+    <title>{% block titulo %}Tecnologia para Todos | Acessibilidade Digital{% endblock %}</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/style.css') }}"
+    >
+
+    <!-- Script que aplica as preferências salvas ANTES da página renderizar,
+         para não "piscar" o site no tema errado a cada troca de página -->
+    <script>
+        (function () {
+            try {
+                var prefs = JSON.parse(localStorage.getItem("prefsAcessibilidade")) || {};
+
+                if (prefs.fonte) {
+                    document.documentElement.style.fontSize = prefs.fonte + "%";
+                }
+                if (prefs.contraste) {
+                    document.documentElement.classList.add("alto-contraste");
+                }
+                if (prefs.dislexia) {
+                    document.documentElement.classList.add("fonte-dislexia");
+                }
+                if (prefs.animacoes) {
+                    document.documentElement.classList.add("reduzir-animacoes");
+                }
+            } catch (e) {}
+        })();
+    </script>
+</head>
+
+<body>
+
+    <a href="#conteudo" class="skip-link">
+        Pular para o conteúdo principal
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <div class="container cabecalho-container">
+
+            <a href="{{ url_for('inicio') }}" class="logo">
+                <span class="logo-icone">✦</span>
+                Tecnologia para Todos
+            </a>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+
+                <ul>
+                    <li>
+                        <a href="{{ url_for('inicio') }}" {% if ativo == 'inicio' %}aria-current="page"{% endif %}>Início</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ url_for('acessibilidade') }}" {% if ativo == 'acessibilidade' %}aria-current="page"{% endif %}>Acessibilidade</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ url_for('alfabetizacao') }}" {% if ativo == 'alfabetizacao' %}aria-current="page"{% endif %}>Alfabetização</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ url_for('seguranca') }}" {% if ativo == 'seguranca' %}aria-current="page"{% endif %}>Segurança Digital</a>
+                    </li>
+
+                    <li>
+                        <a href="{{ url_for('sobre') }}" {% if ativo == 'sobre' %}aria-current="page"{% endif %}>Sobre</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+            <button
+                class="botao-acessibilidade"
+                id="abrir-acessibilidade"
+                type="button"
+                aria-label="Abrir opções de acessibilidade"
+                aria-controls="painel-acessibilidade"
+                aria-expanded="false"
+            >
+                ⚙ Acessibilidade
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- PAINEL DE ACESSIBILIDADE -->
+
+    <aside
+        class="painel-acessibilidade"
+        id="painel-acessibilidade"
+        aria-label="Opções de acessibilidade"
+        aria-hidden="true"
+    >
+
+        <div class="painel-conteudo">
+
+            <div class="painel-topo">
+
+                <div>
+                    <span class="painel-icone" aria-hidden="true">♿</span>
+
+                    <h2>Acessibilidade</h2>
+
+                    <p class="painel-descricao">
+                        Personalize o site de acordo com suas necessidades. Suas escolhas ficam salvas
+                        e valem para todas as páginas.
+                    </p>
+                </div>
+
+                <button
+                    id="fechar-acessibilidade"
+                    class="fechar-acessibilidade"
+                    type="button"
+                    aria-label="Fechar painel de acessibilidade"
+                >
+                    ×
+                </button>
+
+            </div>
+
+            <div class="controles">
+
+                <button id="aumentar-fonte" type="button">
+                    <span aria-hidden="true">🔠</span>
+                    <span>Aumentar fonte</span>
+                </button>
+
+                <button id="diminuir-fonte" type="button">
+                    <span aria-hidden="true">🔡</span>
+                    <span>Diminuir fonte</span>
+                </button>
+
+                <button id="contraste" type="button" aria-pressed="false">
+                    <span aria-hidden="true">👁️</span>
+                    <span>Alto contraste</span>
+                </button>
+
+                <button id="fonte-dislexia" type="button" aria-pressed="false">
+                    <span aria-hidden="true">🔤</span>
+                    <span>Fonte para dislexia (OpenDyslexic)</span>
+                </button>
+
+                <button id="leitura" type="button" aria-pressed="false">
+                    <span aria-hidden="true">🔊</span>
+                    <span>Ler página em voz alta</span>
+                </button>
+
+                <button id="reduzir-animacoes" type="button" aria-pressed="false">
+                    <span aria-hidden="true">🎞️</span>
+                    <span>Reduzir animações</span>
+                </button>
+
+                <button id="resetar" type="button">
+                    <span aria-hidden="true">🔄</span>
+                    <span>Restaurar padrão</span>
+                </button>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+    <div
+        id="mensagem-acessibilidade"
+        class="mensagem-acessibilidade"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <main id="conteudo">
+        {% block conteudo %}{% endblock %}
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="container rodape-container">
+
+            <div>
+                <a href="{{ url_for('inicio') }}" class="logo">
+                    <span class="logo-icone">✦</span>
+                    Tecnologia para Todos
+                </a>
+
+                <p>
+                    Acessibilidade digital para uma tecnologia mais inclusiva.
+                </p>
+            </div>
+
+            <p class="copyright">
+                © 2026 Tecnologia para Todos.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <div
+        id="mensagem-leitura"
+        class="mensagem-leitura"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

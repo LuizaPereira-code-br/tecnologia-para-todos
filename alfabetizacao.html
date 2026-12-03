@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block titulo %}Alfabetização | Tecnologia para Todos{% endblock %}
+
+{% block conteudo %}
+
+    <section class="secao secao-topo" aria-labelledby="titulo-alfabetizacao">
+        <div class="container">
+
+            <div class="secao-cabecalho">
+                <span class="etiqueta">APRENDER NUNCA É TARDE</span>
+                <h2 id="titulo-alfabetizacao">Alfabetização para todos</h2>
+                <p>
+                    Este espaço foi pensado para pessoas idosas e para quem não teve a
+                    oportunidade de aprender a ler e escrever antes. Clique em qualquer
+                    letra, sílaba ou frase para <strong>ouvir a pronúncia</strong>.
+                    Vá no seu tempo — não existe pressa aqui.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ALFABETO -->
+    <section class="secao" aria-labelledby="titulo-alfabeto">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">PASSO 1</span>
+                <h2 id="titulo-alfabeto">O alfabeto</h2>
+                <p>Toque em uma letra para ouvir como ela soa.</p>
+            </div>
+
+            <div class="grade-letras" id="grade-alfabeto" role="group" aria-label="Letras do alfabeto, toque para ouvir">
+                <!-- preenchido via JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SÍLABAS -->
+    <section class="secao recursos-secao" aria-labelledby="titulo-silabas">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">PASSO 2</span>
+                <h2 id="titulo-silabas">Sílabas simples</h2>
+                <p>Junte as letras aos poucos. Toque para ouvir cada família de sílabas.</p>
+            </div>
+
+            <div class="familias-silabas" id="familias-silabas">
+                <!-- preenchido via JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FRASES DE PRÁTICA -->
+    <section class="secao" aria-labelledby="titulo-frases">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">PASSO 3</span>
+                <h2 id="titulo-frases">Pratique com frases do dia a dia</h2>
+                <p>Leia em voz alta e depois toque em "ouvir" para conferir.</p>
+            </div>
+
+            <ul class="lista-frases" id="lista-frases">
+                <!-- preenchido via JavaScript -->
+            </ul>
+
+        </div>
+    </section>
+
+
+    <!-- DICAS -->
+    <section class="secao recursos-secao" aria-labelledby="titulo-dicas">
+        <div class="container">
+
+            <div class="secao-cabecalho centralizado">
+                <span class="etiqueta">DICAS</span>
+                <h2 id="titulo-dicas">Para quem está aprendendo</h2>
+            </div>
+
+            <div class="recursos-grid">
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>⏱️</span></div>
+                    <h3>Vá com calma</h3>
+                    <p>Pratique 10 a 15 minutos por dia. É melhor um pouco todo dia do que muito de uma vez.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>🔊</span></div>
+                    <h3>Use o som</h3>
+                    <p>Ouça cada letra e sílaba quantas vezes precisar antes de tentar ler sozinho.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>✍️</span></div>
+                    <h3>Escreva também</h3>
+                    <p>Tente copiar as letras e frases num papel. Escrever ajuda a fixar a leitura.</p>
+                </article>
+
+                <article class="recurso">
+                    <div class="recurso-icone"><span>🤝</span></div>
+                    <h3>Peça ajuda</h3>
+                    <p>Chame um familiar ou amigo para praticar junto. Aprender acompanhado é mais leve.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+{% endblock %}
