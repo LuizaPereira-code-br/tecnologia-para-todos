@@ -1,0 +1,115 @@
+/* ===== RESPONSIVIDADE ===== */
+
+
+@media (max-width: 950px) {
+
+    .cabecalho-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .navegacao {
+        order: 3;
+        width: 100%;
+    }
+
+    .navegacao ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .demo-dislexia {
+        grid-template-columns: 1fr;
+    }
+
+    .recursos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .cabecalho-container {
+        justify-content: center;
+    }
+
+    .navegacao ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .botao-acessibilidade {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .botao-principal,
+    .botao-secundario {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .painel-acessibilidade {
+        left: 15px;
+        right: 15px;
+        width: auto;
+    }
+
+    .rodape-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .copyright {
+        text-align: left;
+    }
+
+    .item-frase {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .quiz-caixa {
+        padding: 28px 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% from "componentes.html" import cabecalho_secao, grade_cards, grade_recursos %}
+
+{% block titulo %}Acessibilidade | Tecnologia para Todos{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao" aria-labelledby="titulo-acessibilidade">
+    <div class="container">
+        {{ cabecalho_secao(
+            "INCLUSÃO DIGITAL", "titulo-acessibilidade", "O que é acessibilidade digital?",
+            "A acessibilidade digital busca garantir que sites, aplicativos e tecnologias "
+            "possam ser utilizados por pessoas com diferentes necessidades e limitações — "
+            "visuais, motoras, auditivas ou cognitivas, como a dislexia.") }}
+        {{ grade_cards(conceitos) }}
+    </div>
+</section>
+
+<section class="secao recursos-secao" aria-labelledby="titulo-demo">
+    <div class="container">
+        {{ cabecalho_secao(
+            "PARA PESSOAS COM DISLEXIA", "titulo-demo", "Experimente a fonte OpenDyslexic",
+            "OpenDyslexic é uma fonte gratuita desenhada especificamente para facilitar a "
+            "leitura de pessoas com dislexia: as letras têm a base mais pesada, o que ajuda "
+            "o cérebro a não \"girar\" ou confundir caracteres parecidos (como b/d/p/q).",
+            centralizado=True) }}
+
+        <div class="demo-dislexia">
+            <div class="demo-caixa">
+                <span class="demo-etiqueta">Fonte padrão do site</span>
+                <p class="demo-texto">{{ texto_demo }}</p>
+            </div>
+
+            <div class="demo-caixa demo-caixa-dislexia">
+                <span class="demo-etiqueta">Fonte OpenDyslexic</span>
+                <p class="demo-texto fonte-opendyslexic-forcada">{{ texto_demo }}</p>
+            </div>
+        </div>
+
+        <div class="demo-acao">
+            <button id="ativar-dislexia-demo" type="button" class="botao-principal">
+                Ativar OpenDyslexic em todo o site <span>→</span>
+            </button>
+            <p class="demo-nota">
+                Isso ativa o mesmo interruptor do painel de acessibilidade (ícone ⚙ no topo
+                da página) e vale para todas as páginas do site.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="secao" aria-labelledby="titulo-recursos">
+    <div class="container">
+        {{ cabecalho_secao(
+            "RECURSOS", "titulo-recursos", "Como tornar um site mais acessível?",
+            "Pequenas decisões durante o desenvolvimento podem transformar completamente "
+            "a experiência de navegação.",
+            centralizado=True) }}
+        {{ grade_recursos(boas_praticas) }}
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% from "componentes.html" import cabecalho_secao, grade_cards, grade_recursos %}
+
+{% block titulo %}Segurança Digital | Tecnologia para Todos{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao secao-topo" aria-labelledby="titulo-seguranca">
+    <div class="container">
+        {{ cabecalho_secao(
+            "FIQUE ATENTO", "titulo-seguranca", "Não caia em golpes digitais",
+            "Todos os dias, milhares de pessoas perdem dinheiro para golpes na internet — "
+            "muitas vezes por não saber reconhecer os sinais de alerta. Aqui você aprende "
+            "a se proteger, com exemplos reais.") }}
+    </div>
+</section>
+
+<section class="secao recursos-secao" aria-labelledby="titulo-tipos">
+    <div class="container">
+        {{ cabecalho_secao("OS MAIS COMUNS", "titulo-tipos",
+                           "Golpes que você precisa conhecer", centralizado=True) }}
+        {{ grade_cards(golpes) }}
+    </div>
+</section>
+
+<section class="secao" aria-labelledby="titulo-quiz">
+    <div class="container">
+        {{ cabecalho_secao("TESTE-SE", "titulo-quiz", "É golpe ou não é?",
+                           "Leia a situação e diga se você acha que é um golpe.",
+                           centralizado=True) }}
+
+        {# As perguntas vêm do Python (content.py) e são lidas pelo quiz.js #}
+        <div class="quiz-caixa" id="quiz-golpes" data-perguntas='{{ perguntas_quiz|tojson }}'>
+            <p class="quiz-progresso" id="quiz-progresso" aria-live="polite"></p>
+            <p class="quiz-pergunta" id="quiz-pergunta"></p>
+
+            <div class="quiz-botoes">
+                <button type="button" class="botao-principal" id="quiz-sim">É golpe</button>
+                <button type="button" class="botao-secundario" id="quiz-nao">Não é golpe</button>
+            </div>
+
+            <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+            <button type="button" class="botao-secundario quiz-reiniciar" id="quiz-reiniciar" hidden>
+                Reiniciar teste
+            </button>
+        </div>
+    </div>
+</section>
+
+<section class="secao recursos-secao" aria-labelledby="titulo-protecao">
+    <div class="container">
+        {{ cabecalho_secao("SE ACONTECER COM VOCÊ", "titulo-protecao",
+                           "Como se proteger", centralizado=True) }}
+        {{ grade_recursos(protecoes) }}
+    </div>
+</section>
+
+{% endblock %}

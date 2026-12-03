@@ -1,0 +1,167 @@
+/* ===== ACESSIBILIDADE ===== */
+
+
+.skip-link {
+    position: fixed;
+    left: 20px;
+    top: -100px;
+    z-index: 9999;
+
+    padding: 12px 20px;
+
+    background: var(--roxo);
+    color: white;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 20px;
+}
+
+
+/* ===== CABEÇALHO ===== */
+
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(8, 3, 15, 0.85);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid var(--borda);
+}
+
+.cabecalho-container {
+    min-height: 76px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    font-size: 1.05rem;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.logo-icone {
+    color: var(--roxo-neon);
+    font-size: 1.4rem;
+
+    text-shadow: 0 0 15px var(--roxo-claro);
+}
+
+.navegacao ul {
+    display: flex;
+    gap: 30px;
+}
+
+.navegacao a {
+    color: var(--cinza);
+
+    font-size: 0.9rem;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.navegacao a:hover,
+.navegacao a:focus,
+.navegacao a[aria-current="page"] {
+    color: var(--branco);
+}
+
+.botao-acessibilidade {
+    border: 1px solid var(--borda);
+    background: rgba(124, 58, 237, 0.1);
+
+    color: var(--branco);
+
+    padding: 10px 15px;
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-acessibilidade:hover,
+.botao-acessibilidade:focus {
+    background: var(--roxo);
+    box-shadow: 0 0 20px rgba(124, 58, 237, 0.35);
+}
+
+
+/* ===== SEÇÕES ===== */
+
+
+.secao {
+    padding: 110px 0;
+}
+
+.secao-topo {
+    padding-top: 160px;
+}
+
+.secao-cabecalho {
+    max-width: 750px;
+    margin-bottom: 55px;
+}
+
+.secao-cabecalho h2,
+.sobre-titulo h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+}
+
+.secao-cabecalho p {
+    color: var(--cinza);
+}
+
+.centralizado {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+
+/* ===== RODAPÉ ===== */
+
+
+.rodape {
+    padding: 40px 0;
+    border-top: 1px solid var(--borda);
+    background: #050208;
+}
+
+.rodape-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.rodape p {
+    margin-top: 8px;
+    color: var(--cinza);
+    font-size: 0.8rem;
+}
+
+.copyright {
+    text-align: right;
+}

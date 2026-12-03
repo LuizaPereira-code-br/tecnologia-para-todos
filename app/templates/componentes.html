@@ -1,0 +1,50 @@
+{# Macros reutilizáveis: evitam repetir o mesmo HTML em várias páginas #}
+
+{% macro cabecalho_secao(etiqueta, id_titulo, titulo, texto=None, centralizado=False) %}
+<div class="secao-cabecalho{% if centralizado %} centralizado{% endif %}">
+    <span class="etiqueta">{{ etiqueta }}</span>
+    <h2 id="{{ id_titulo }}">{{ titulo }}</h2>
+    {% if texto %}<p>{{ texto }}</p>{% endif %}
+</div>
+{% endmacro %}
+
+
+{% macro card(item, numero) %}
+<article class="card">
+    <div class="card-icone"><span>{{ item.icone|safe }}</span></div>
+    <span class="numero-card">{{ "%02d"|format(numero) }}</span>
+    <h3>{{ item.titulo }}</h3>
+    <p>{{ item.texto }}</p>
+    {% if item.link %}
+        <a class="card-link" href="{{ url_for(item.link.endpoint) }}">{{ item.link.rotulo }}</a>
+    {% endif %}
+</article>
+{% endmacro %}
+
+
+{% macro grade_cards(itens) %}
+<div class="cards">
+    {% for item in itens %}{{ card(item, loop.index) }}{% endfor %}
+</div>
+{% endmacro %}
+
+
+{% macro grade_recursos(itens) %}
+<div class="recursos-grid">
+    {% for item in itens %}
+    <article class="recurso">
+        <div class="recurso-icone"><span>{{ item.icone|safe }}</span></div>
+        <h3>{{ item.titulo }}</h3>
+        <p>{{ item.texto }}</p>
+    </article>
+    {% endfor %}
+</div>
+{% endmacro %}
+
+
+{% macro botao_painel(id, icone, rotulo, alternavel=False) %}
+<button id="{{ id }}" type="button"{% if alternavel %} aria-pressed="false"{% endif %}>
+    <span aria-hidden="true">{{ icone }}</span>
+    <span>{{ rotulo }}</span>
+</button>
+{% endmacro %}

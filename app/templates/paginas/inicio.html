@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% from "componentes.html" import cabecalho_secao, grade_cards %}
+
+{% block conteudo %}
+
+<section id="inicio" class="hero" aria-labelledby="titulo-principal">
+
+    <div class="hero-brilho brilho-1"></div>
+    <div class="hero-brilho brilho-2"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-conteudo">
+            <span class="etiqueta">ACESSIBILIDADE DIGITAL</span>
+
+            <h1 id="titulo-principal">
+                Tecnologia para todos,
+                <span>sem deixar ninguém para trás.</span>
+            </h1>
+
+            <p class="hero-texto">
+                A tecnologia deve ser acessível para todas as pessoas. Aqui você encontra
+                recursos de verdade: uma fonte especial para quem tem dislexia, aulas de
+                alfabetização para quem não teve a oportunidade de estudar, e um guia para
+                não cair em golpes digitais.
+            </p>
+
+            <div class="hero-botoes">
+                <a href="{{ url_for('main.acessibilidade') }}" class="botao-principal">
+                    Conheça a acessibilidade <span>→</span>
+                </a>
+                <a href="#recursos" class="botao-secundario">Ver recursos</a>
+            </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="circulo-externo"></div>
+
+            <div class="visual-card">
+                <div class="visual-topo"><span></span><span></span><span></span></div>
+                <div class="visual-conteudo">
+                    <div class="visual-icone"><span>&#x267F;</span></div>
+                    <div class="visual-linha grande"></div>
+                    <div class="visual-linha"></div>
+                    <div class="visual-botoes"><span></span><span></span><span></span></div>
+                </div>
+            </div>
+
+            <div class="icone-flutuante icone-1"><span>&#x1F441;</span></div>
+            <div class="icone-flutuante icone-2"><span>&#x2328;</span></div>
+            <div class="icone-flutuante icone-3"><span>&#x1F50A;</span></div>
+        </div>
+
+    </div>
+</section>
+
+<section id="recursos" class="secao" aria-labelledby="titulo-recursos-home">
+    <div class="container">
+        {{ cabecalho_secao(
+            "O QUE VOCÊ ENCONTRA AQUI", "titulo-recursos-home", "Um site que funciona pra você",
+            "Não é só uma página explicando acessibilidade — cada recurso abaixo realmente funciona no site.",
+            centralizado=True) }}
+        {{ grade_cards(destaques) }}
+    </div>
+</section>
+
+{% endblock %}

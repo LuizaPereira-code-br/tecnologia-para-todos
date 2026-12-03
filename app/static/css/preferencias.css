@@ -1,0 +1,39 @@
+/* ===== ALTO CONTRASTE ===== */
+html.alto-contraste {
+    --fundo: #000000;
+    --fundo-2: #000000;
+    --card: #050505;
+    --texto: #ffffff;
+    --cinza: #ffffff;
+    --borda: #ffffff;
+    --roxo: #ffffff;
+    --roxo-claro: #ffffff;
+    --roxo-neon: #ffffff;
+}
+
+/* ===== FONTE PARA DISLEXIA (OpenDyslexic) ===== */
+html.fonte-dislexia,
+html.fonte-dislexia body {
+    --fonte-principal: 'OpenDyslexic', 'Inter', sans-serif;
+}
+
+html.fonte-dislexia * {
+    letter-spacing: 0.4px;
+    line-height: 1.75;
+}
+
+.fonte-opendyslexic-forcada {
+    font-family: 'OpenDyslexic', 'Inter', sans-serif;
+    letter-spacing: 0.4px;
+    line-height: 1.75;
+}
+
+/* ===== REDUZIR ANIMAÇÕES ===== */
+html.reduzir-animacoes *,
+html.reduzir-animacoes *::before,
+html.reduzir-animacoes *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+}

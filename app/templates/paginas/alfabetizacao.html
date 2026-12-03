@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% from "componentes.html" import cabecalho_secao, grade_recursos %}
+
+{% block titulo %}Alfabetização | Tecnologia para Todos{% endblock %}
+
+{% block conteudo %}
+
+<section class="secao secao-topo" aria-labelledby="titulo-alfabetizacao">
+    <div class="container">
+        {{ cabecalho_secao(
+            "APRENDER NUNCA É TARDE", "titulo-alfabetizacao", "Alfabetização para todos",
+            "Este espaço foi pensado para pessoas idosas e para quem não teve a oportunidade "
+            "de aprender a ler e escrever antes. Clique em qualquer letra, sílaba ou frase "
+            "para ouvir a pronúncia. Vá no seu tempo — não existe pressa aqui.") }}
+    </div>
+</section>
+
+{# data-falar: texto lido em voz alta pelo módulo alfabetizacao.js #}
+
+<section class="secao" aria-labelledby="titulo-alfabeto">
+    <div class="container">
+        {{ cabecalho_secao("PASSO 1", "titulo-alfabeto", "O alfabeto",
+                           "Toque em uma letra para ouvir como ela soa.", centralizado=True) }}
+
+        <div class="grade-letras" role="group" aria-label="Letras do alfabeto, toque para ouvir">
+            {% for letra in alfabeto %}
+            <button type="button" class="tecla-letra" data-falar="{{ letra }}"
+                    aria-label="Ouvir a letra {{ letra }}">{{ letra }}</button>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="secao recursos-secao" aria-labelledby="titulo-silabas">
+    <div class="container">
+        {{ cabecalho_secao("PASSO 2", "titulo-silabas", "Sílabas simples",
+                           "Junte as letras aos poucos. Toque para ouvir cada família de sílabas.",
+                           centralizado=True) }}
+
+        <div class="familias-silabas">
+            {% for familia in familias_silabas %}
+            <div class="familia-silaba">
+                <h3>{{ familia.titulo }}</h3>
+                <div class="silabas-linha">
+                    {% for silaba in familia.silabas %}
+                    <button type="button" class="tecla-silaba" data-falar="{{ silaba }}"
+                            aria-label="Ouvir a sílaba {{ silaba }}">{{ silaba }}</button>
+                    {% endfor %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="secao" aria-labelledby="titulo-frases">
+    <div class="container">
+        {{ cabecalho_secao("PASSO 3", "titulo-frases", "Pratique com frases do dia a dia",
+                           "Leia em voz alta e depois toque em \"ouvir\" para conferir.",
+                           centralizado=True) }}
+
+        <ul class="lista-frases">
+            {% for frase in frases %}
+            <li class="item-frase">
+                <span>{{ frase }}</span>
+                <button type="button" class="botao-ouvir" data-falar="{{ frase }}"
+                        aria-label="Ouvir a frase: {{ frase }}">🔊 Ouvir</button>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>
+
+<section class="secao recursos-secao" aria-labelledby="titulo-dicas">
+    <div class="container">
+        {{ cabecalho_secao("DICAS", "titulo-dicas", "Para quem está aprendendo", centralizado=True) }}
+        {{ grade_recursos(dicas) }}
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,268 @@
+/* ===== PAINEL ===== */
+
+
+.painel-acessibilidade {
+    position: fixed;
+
+    top: 90px;
+    right: 25px;
+
+    width: 340px;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+
+    padding: 25px;
+
+    background: #13091e;
+
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+    z-index: 2000;
+
+    transform: translateX(130%);
+    opacity: 0;
+
+    transition: 0.3s;
+}
+
+.painel-acessibilidade.ativo {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.painel-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.painel-topo h2 {
+    font-size: 1.2rem;
+}
+
+.fechar-acessibilidade {
+    border: 0;
+    background: transparent;
+
+    color: white;
+
+    font-size: 1.8rem;
+
+    cursor: pointer;
+}
+
+.painel-descricao {
+    margin: 12px 0 20px;
+
+    color: var(--cinza);
+    font-size: 0.85rem;
+}
+
+.controles {
+    display: grid;
+    gap: 10px;
+}
+
+.controles button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+
+    background: rgba(124, 58, 237, 0.1);
+    color: white;
+
+    cursor: pointer;
+
+    text-align: left;
+    font-size: 0.9rem;
+
+    transition: 0.3s;
+}
+
+.controles button:hover,
+.controles button:focus {
+    background: var(--roxo);
+}
+
+.controles button[aria-pressed="true"] {
+    background: var(--roxo);
+    border-color: var(--roxo-neon);
+}
+
+
+/* ===== CARDS ===== */
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    position: relative;
+    padding: 32px;
+
+    background: linear-gradient(145deg, rgba(20, 10, 32, 0.95), rgba(12, 5, 20, 0.95));
+
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+
+    width: 100px;
+    height: 100px;
+
+    top: -50px;
+    right: -50px;
+
+    border-radius: 50%;
+
+    background: var(--roxo);
+    filter: blur(50px);
+    opacity: 0.15;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(168, 85, 247, 0.5);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.card-icone {
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+
+    border-radius: 16px;
+
+    background: rgba(124, 58, 237, 0.15);
+
+    font-size: 1.7rem;
+}
+
+.numero-card {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+
+    color: rgba(168, 85, 247, 0.45);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.card p {
+    color: var(--cinza);
+    font-size: 0.92rem;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 16px;
+
+    color: var(--roxo-neon);
+    font-weight: 700;
+    font-size: 0.88rem;
+}
+
+.card-link:hover {
+    text-decoration: underline;
+}
+
+
+/* ===== RECURSOS ===== */
+
+
+.recursos-secao {
+    background: var(--fundo-2);
+}
+
+.recursos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.recurso {
+    padding: 30px;
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    background: rgba(124, 58, 237, 0.04);
+    transition: 0.3s;
+}
+
+.recurso:hover {
+    transform: translateY(-5px);
+    background: rgba(124, 58, 237, 0.08);
+    border-color: rgba(168, 85, 247, 0.45);
+}
+
+.recurso-icone {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.recurso h3 {
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.recurso p {
+    color: var(--cinza);
+    font-size: 0.92rem;
+}
+
+
+/* ===== MENSAGENS ===== */
+
+
+.mensagem-acessibilidade {
+    position: fixed;
+
+    left: 50%;
+    bottom: 25px;
+    transform: translate(-50%, 150px);
+
+    padding: 15px 25px;
+
+    background: #170a25;
+    border: 1px solid var(--roxo-claro);
+    border-radius: 10px;
+
+    color: white;
+
+    z-index: 3000;
+
+    opacity: 0;
+
+    transition: 0.3s;
+}
+
+.mensagem-acessibilidade.mostrar {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
