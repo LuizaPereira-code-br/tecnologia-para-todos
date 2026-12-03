@@ -51,11 +51,9 @@ Feito por alunos da faculdade Uninassau.
 
 Alunos: M. Luiza Pereira,
 
-
 M. Eduarda Gomes,
-
 
 Ana Luísa Rodrigues,
 
-
 Rebeca Souza.
+
