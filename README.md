@@ -49,11 +49,11 @@ tests/                  # testes automatizados (pytest)
 Feito por alunos da faculdade Uninassau.
 
 
-Alunos: M. Luiza Pereira,
+Alunos: M. Luiza Pereira-01808591,
 
-M. Eduarda Gomes,
+M. Eduarda Gomes-01905966,
 
-Ana Luísa Rodrigues,
+Ana Luísa Rodrigues-01903962,
 
-Rebeca Souza.
+Rebeca Souza-01907103.
 
